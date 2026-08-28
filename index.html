@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lawrence Chen 的個人電子名片" />
+  <title>Lawrence Chen | Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <main class="card" id="card">
+    <nav class="topbar" aria-label="網站控制項">
+      <a class="brand" href="#home" aria-label="Lawrence Chen 首頁"><span class="brand-mark"><i></i></span><span>LC. STUDIO</span></a>
+      <div class="controls">
+        <button class="control language-control" id="languageToggle" type="button" aria-label="Switch language"><span class="lang-current">EN</span><span class="lang-divider">/</span><span>中</span></button>
+        <button class="control theme-control" id="themeToggle" type="button" aria-label="切換色彩主題"><span class="sun">☼</span><span class="moon">☾</span></button>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="intro-copy">
+        <p class="eyebrow" data-i18n="eyebrow">GRADUATE PROFILE · CLASS OF 2026</p>
+        <h1>Lawrence<br /><span>Chen.</span></h1>
+        <p class="role" data-i18n="role">應屆高中畢業生 · 數位創作愛好者</p>
+        <p class="bio" data-i18n="bio">剛完成高中旅程，準備帶著好奇心與創造力，探索更多可能。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:hello@lawrencechen.design"><span data-i18n="contact">聯絡我</span><span aria-hidden="true">↗</span></a>
+          <a class="button text-button" href="#about"><span data-i18n="discover">認識更多</span><span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="portrait-wrap" aria-label="Alex Chen 的抽象個人肖像">
+        <div class="portrait-grid"></div><div class="portrait-shape shape-a"></div><div class="portrait-shape shape-b"></div><div class="portrait-shape shape-c"></div>
+        <div class="portrait-initials">LC</div><div class="portrait-caption">TAIPEI · TAIWAN</div><div class="portrait-tag">DESIGN TYPE</div>
+      </div>
+    </section>
+
+    <section class="info-grid" id="about">
+      <article class="info-block"><span class="block-number">01</span><div><p class="label" data-i18n="basedLabel">所在地</p><p class="info-value" data-i18n="basedValue">台灣 · 台北</p></div></article>
+      <article class="info-block"><span class="block-number">02</span><div><p class="label" data-i18n="focusLabel">興趣領域</p><p class="info-value" data-i18n="focusValue">設計 · 科技 · 影像</p></div></article>
+      <article class="info-block"><span class="block-number">03</span><div><p class="label" data-i18n="availableLabel">目前狀態</p><p class="info-value available"><i></i><span data-i18n="availableValue">準備迎接大學生活</span></p></div></article>
+    </section>
+
+    <section class="story-section reveal-section">
+      <div class="section-heading"><p class="eyebrow" data-i18n="storyKicker">ABOUT THE TRAINER</p><h2 data-i18n="storyTitle">設計，是一場<br><span>持續探索。</span></h2></div>
+      <div class="story-copy"><p data-i18n="storyCopy">嗨，我是 Lawrence。擁有產品設計與前端實作的跨域背景，喜歡從使用者真正的需求出發，打造兼具個性與直覺感的數位產品。</p><p data-i18n="storyCopyTwo">從早期概念、介面系統到上線後的優化，我喜歡和好奇的人一起，將每一次挑戰轉化為值得記住的體驗。</p><a class="mini-link" href="mailto:hello@lawrencechen.design"><span data-i18n="sayHello">來打聲招呼</span> <b>→</b></a></div>
+    </section>
+
+    <section class="stats-grid reveal-section" aria-label="專業數據">
+        <article class="stat-card blue-card"><span class="stat-icon">✦</span><strong data-count="3">0</strong><span data-i18n="statYears">年創作練習</span></article>
+        <article class="stat-card yellow-card"><span class="stat-icon">◉</span><strong data-count="8">0</strong><span data-i18n="statProjects">個校園作品</span></article>
+        <article class="stat-card red-card"><span class="stat-icon">♡</span><strong data-count="6">0</strong><span data-i18n="statPartners">位一起創作的朋友</span></article>
+    </section>
+
+    <section class="skills-section reveal-section">
+      <div class="section-heading"><p class="eyebrow" data-i18n="skillsKicker">CORE ABILITIES</p><h2 data-i18n="skillsTitle">我的<br><span>技能圖鑑。</span></h2></div>
+      <div class="skill-list">
+        <article class="skill-item"><div class="skill-top"><span>01 · Visual Design</span><b>82%</b></div><div class="meter"><i style="--level:82%"></i></div><p data-i18n="skillOne">海報、社群貼文與簡報視覺的設計練習。</p></article>
+        <article class="skill-item"><div class="skill-top"><span>02 · Web Making</span><b>70%</b></div><div class="meter"><i style="--level:70%"></i></div><p data-i18n="skillTwo">HTML、CSS、JavaScript 與好玩的小型網頁專案。</p></article>
+        <article class="skill-item"><div class="skill-top"><span>03 · Photography</span><b>76%</b></div><div class="meter"><i style="--level:76%"></i></div><p data-i18n="skillThree">用鏡頭記錄日常，也練習用畫面說故事。</p></article>
+      </div>
+    </section>
+
+    <section class="journey-section reveal-section">
+      <div class="section-heading"><p class="eyebrow" data-i18n="journeyKicker">JOURNEY LOG</p><h2 data-i18n="journeyTitle">持續<br><span>升級中。</span></h2></div>
+      <ol class="timeline">
+        <li><span>2026</span><div><h3 data-i18n="journeyOneTitle">高中畢業！</h3><p data-i18n="journeyOneText">完成高中旅程，準備前往大學開啟新的冒險。</p></div></li>
+        <li><span>2025</span><div><h3 data-i18n="journeyTwoTitle">校園創作計畫</h3><p data-i18n="journeyTwoText">參與活動視覺與社團專案，在合作中找到創作的樂趣。</p></div></li>
+        <li><span>2023</span><div><h3 data-i18n="journeyThreeTitle">第一次做網站</h3><p data-i18n="journeyThreeText">從一段 HTML 開始，發現把想像做成畫面的成就感。</p></div></li>
+      </ol>
+    </section>
+
+    <section class="contact-panel reveal-section">
+      <span class="contact-orb orb-one"></span><span class="contact-orb orb-two"></span>
+      <p class="eyebrow" data-i18n="contactKicker">LET'S CREATE TOGETHER</p><h2 data-i18n="contactTitle">下一個精彩專案，<br><span>一起開始吧！</span></h2><a href="mailto:hello@lawrencechen.design" class="contact-email">hello@lawrencechen.design <b>↗</b></a>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Lawrence Chen</p>
+      <div class="socials"><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:hello@alexchen.design">Email</a></div>
+      <p class="footer-note" data-i18n="footerNote">保持好奇，持續創造。</p>
+    </footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
